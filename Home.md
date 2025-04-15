@@ -149,6 +149,7 @@ Az útvonalakat a `routes/AppRouter.tsx` kezeli, `react-router-dom` segítségé
 ### Fejlesztői környezet indítása:
 
 ```bash
+cd frontend
 npm install
 npm run dev
 
